@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Submarine Post Office — an escape room</title>
+<meta name="description" content="One locked room under the sea: three hatch bolts, a counting sea, a keypad, a pressure dial, and a cat asleep on duty.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="hud">
+    <div id="title-block">
+      <h1>THE SUBMARINE POST OFFICE</h1>
+      <p id="objective">The hatch is bolted three ways. Find a way out before the mail boat surfaces.</p>
+    </div>
+    <div id="bolts" aria-label="Hatch bolts">
+      <span class="bolt" id="bolt-key"><i></i>KEY</span>
+      <span class="bolt" id="bolt-code"><i></i>CODE</span>
+      <span class="bolt" id="bolt-pressure"><i></i>PRESSURE</span>
+    </div>
+    <div id="hud-right">
+      <span id="timer" title="Time in the room">00:00</span>
+      <button id="hint-btn" type="button">Hint <kbd>H</kbd></button>
+      <button id="sound-btn" type="button" aria-label="Toggle sound">Sound on</button>
+      <button id="restart-btn" type="button">Restart</button>
+    </div>
+  </header>
+
+  <section id="room-wrap">
+    <div id="room" role="application" aria-label="One locked room. Click objects to examine and use them."></div>
+    <div id="tooltip" hidden></div>
+
+    <div id="keypad" hidden role="dialog" aria-label="Safe keypad">
+      <div class="keypad-card">
+        <h2>MAIL SAFE</h2>
+        <p class="keypad-sub">Three digits. The sea keeps count.</p>
+        <div id="keypad-display" aria-live="polite">_ _ _</div>
+        <div id="keypad-grid"></div>
+        <button id="keypad-close" type="button">Step back <kbd>Esc</kbd></button>
+      </div>
+    </div>
+
+    <div id="win" hidden role="dialog" aria-label="You escaped">
+      <div class="win-card">
+        <p class="win-kicker">THE HATCH SWINGS OPEN</p>
+        <h2>Post delivered. Postman escaped.</h2>
+        <p id="win-stats"></p>
+        <p class="win-note">Dawn, salt air, and one very late parcel. The sea kept count — and so did you.</p>
+        <button id="win-again" type="button">Play again</button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="dock">
+    <div id="inventory" aria-label="Inventory"></div>
+    <p id="message" aria-live="polite">Locked in with the morning mail. Click around the room — everything here answers.</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
