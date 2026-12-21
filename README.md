@@ -49,4 +49,6 @@ the pressure vents the pipe with a scream so the dial teaches itself.
 MIT licensed. Original code, art, names and sounds. The post cat is
 asleep on duty and will not help you.
 
+Entered in [Make the best escape room game](https://make.fun/bounty/best-escape-room-game-20261221-1600) on make.fun.
+
 <sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
